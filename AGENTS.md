@@ -30,7 +30,8 @@ looked at in both outputs, in the paper preset and in the dark one.
 
 ## Rules
 
-- Titles under 30 characters, one claim each, sentence case in the source (the theme sets caps).
+- Titles under 30 characters, sentence case in the source (the theme sets caps). A title names the subject or asks the
+  question and never gives the answer away; the slide's one claim goes in `Line:` and the study text (`docs/POLICY.md`).
 - A visual on every slide, as large as the slide allows; two one-line bullets leave 4.1 to 4.4 cm of figure.
 - Bullets are one line at the live font (about 70 characters); longer text goes to the notes or a study-only block.
 - Reveal only where the order is the explanation; the study PDF always shows everything, answers included.

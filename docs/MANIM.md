@@ -11,7 +11,7 @@ and every clip starts with `from kit import *`, which gives it the modules below
 
 ## nmstyle: the house style
 
-The clips carry no titles; the slide supplies the claim. Importing the kit sets the render to 1280 by 720 at 30 frames per second, a frame of 16 by 9 scene units, and the slide colour as background; `clip_size()` or `NM_CLIP_SIZE` change the size and keep the frame 9 units high.
+The clips carry no titles; the slide has the title and the notes the claim. Importing the kit sets the render to 1280 by 720 at 30 frames per second, a frame of 16 by 9 scene units, and the slide colour as background; `clip_size()` or `NM_CLIP_SIZE` change the size and keep the frame 9 units high.
 
 Colours come from the deck's `_brand.yml`, found upwards from the working directory or named by `LECTUREKIT_BRAND` (`LECTUREKIT_MODE=dark` selects the dark side of a unified file), so a clip re-rendered after a restyle follows the new palette (`lk clips --mode dark` sets both for the dark preset, from the brand file that `_quarto-dark.yml` names); the paper preset's values are the fall-back. The constants: `INK`, `MUTED`, `HAIR`, `PAPER`, `SLIDE`; `BLUE` (the concept blue), `TEAL` (state), `ORANGE` (update), `PURPLE` (context), `RED` and `CAVEAT`; `INPUT`, `EXAMPLE`, `ANCHOR`, `QUESTION`; the model colours `GAUSS`, `DOG`, `CSS`, `DN` and `FUTURE` (drawn dotted); `COLORS`, the whole dictionary, and `token(name)` for a project token that has no constant.
 

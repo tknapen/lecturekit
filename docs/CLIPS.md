@@ -1,6 +1,6 @@
 # Clips
 
-A clip is a short animation that plays in the live deck and prints as a still in the study PDF. The clip shows the mechanism and nothing else; the slide supplies the claim. This page gives the rules a clip follows, the seam between a deck and whatever rendered the clip (`assets/clips/clips.json` and the `clip=` form of the movie block), what `lk clips` does, a clip in parts (the stops where a deck may hold a clip, from each producer, and what the deck does with them), `lk clips adopt` for an MP4 made elsewhere, the Manim kit in brief, and manim8, the second producer.
+A clip is a short animation that plays in the live deck and prints as a still in the study PDF. The clip shows the mechanism and nothing else; the slide has the title and the notes the claim. This page gives the rules a clip follows, the seam between a deck and whatever rendered the clip (`assets/clips/clips.json` and the `clip=` form of the movie block), what `lk clips` does, a clip in parts (the stops where a deck may hold a clip, from each producer, and what the deck does with them), `lk clips adopt` for an MP4 made elsewhere, the Manim kit in brief, and manim8, the second producer.
 
 ## Rules
 

@@ -4,7 +4,7 @@ Agreed 14 October 2026 for the 2026 run of the course these rules were written f
 
 ## The budget
 
-A slot is two hours. With a break and the usual start, that is about 95 to 100 minutes of teaching, and the heuristic keeps the prepared core to 80 to 85 percent of that, so the live deck is planned for about 80 minutes and the rest is questions, stories and improvisation. At 20 to 25 live slides that is 3.5 to 4 minutes per content slide, which is the right pace for a conceptual course: one claim per slide, stated in the title, with time to think.
+A slot is two hours. With a break and the usual start, that is about 95 to 100 minutes of teaching, and the heuristic keeps the prepared core to 80 to 85 percent of that, so the live deck is planned for about 80 minutes and the rest is questions, stories and improvisation. At 20 to 25 live slides that is 3.5 to 4 minutes per content slide, which is the right pace for a conceptual course: one claim per slide, with time to think.
 
 A lecture therefore has: title, learning goals, 17 to 21 content slides, takeaways, a self-check, references. A lecture outline's five to seven sections map to three or four slides each. A 15 minute talk, the worked example, has seven.
 
@@ -12,7 +12,7 @@ Put the planned minutes on each slide heading, `{role=concept time=4}`, and a `b
 
 ## Reveals
 
-The default is a complete slide. Everything the slide argues is visible when it appears, because the title already states the claim and the audience reads ahead anyway; a click per bullet adds a pause per bullet and about a hundred clicks per lecture.
+The default is a complete slide. Everything the slide argues is visible when it appears, because the audience reads ahead anyway; a click per bullet adds a pause per bullet and about a hundred clicks per lecture.
 
 Reveal only where the order is the explanation:
 
@@ -60,12 +60,13 @@ Added 15 October 2026, after the lecture 2 review.
 
 ## Rules added 27 October 2026
 
-Four rules from the review of lecture 1, which apply to every deck from here on.
+Five rules, which apply to every deck from here on: four from the review of lecture 1, and the third, added on 24 December 2026.
 
 1. Colour emphasis in the text. Each slide colours the words that carry it: `[words]{.blue}` for the term or claim to keep (the concept being introduced, the thing to remember), `[words]{.red}` for the trap, the contrast, what is not the case or what still has to be shown. One to three coloured phrases per slide; bold stays for labels (the name of a grading component, a step in a list), italics for the usual typographic uses. The colours are the course blue (`nmInput`, #0072B2) and the caveat red (`nmCaveat`, #A33A32); the filter turns the spans into `\textcolor` on the page and into `.blue` and `.red` classes in the browser. Choosing the words is part of writing the slide: ask what the one phrase is that the audience should still see when the slide is gone, and what the one phrase is that they get wrong.
 2. A visual on every slide. Every slide carries a figure, an image or a diagram; a slide of bullets alone is a draft. Images are easy to find and make a deck far more inviting: the paper's own figures when the licence allows (CC BY papers, PLOS, eLife, PMC author manuscripts), Wikimedia Commons for portraits and historical photographs, a logo or headshot from the organisation's own site for a named person or product, and the deck's own TikZ figures for anything schematic. Record the source in the slide notes and in `MANIFEST.md`. A row of images is `::: {.row live-height=200px}` around one paragraph of images with `{height=20mm}`. Check: `lk review shoot --sheet` shows every slide on one sheet.
-3. Titles on one line. A slide title fits one line in both outputs: 30 characters is the limit in the serif capitals (the build warns beyond that; `lk review measure` and `lk review shoot` report wrapped titles). A title that wraps and leaves a single word on its second line is shortened, which gives the rest of the slide its room back. Say the claim in fewer words rather than hyphenate or shrink.
-4. Citations in italics. Every in-text citation, parenthetical or author-in-text, is set in italics in both outputs. Nothing to do in the source.
+3. Titles give nothing away. A title names the subject or asks the question; it does not state the answer, the result or the claim, so that the room can predict before it sees (policy of 24 December 2026; until then the title stated the claim). "Whose signal is it?" and not "Borrowed from below"; "Which echo time is best?" and not "Read the image near T2*". The test: could someone who has read only the title answer the question of the slide? The same holds for the deck's title and subtitle, and for the title of a live model or a notebook that belongs to the slide. The claim keeps its places: `Line:` in the notes, the study-only text, and the takeaways.
+4. Titles on one line. A slide title fits one line in both outputs: 30 characters is the limit in the serif capitals (the build warns beyond that; `lk review measure` and `lk review shoot` report wrapped titles). A title that wraps and leaves a single word on its second line is shortened, which gives the rest of the slide its room back. Use fewer words rather than hyphenate or shrink.
+5. Citations in italics. Every in-text citation, parenthetical or author-in-text, is set in italics in both outputs. Nothing to do in the source.
 
 ## Engagement
 
@@ -92,7 +93,7 @@ The roles, with their tokens (the paper preset's values) and recurring treatment
 
 | Role | Token / hex | Recurring treatment |
 | --- | --- | --- |
-| Ordinary explanation (`explanation`) | `nmInk` / `202B33` | Charcoal heading, white background; title states the claim |
+| Ordinary explanation (`explanation`) | `nmInk` / `202B33` | Charcoal heading, white background |
 | Core concept or definition (`concept`) | `nmConcept` / `175B8E` | Deep blue heading and explicit "Core concept" label; preserve a definition or distinction |
 | Caveat or limitation (`caveat`) | `nmCaveat` / `A33A32` | Brick red heading and "Caveat" label; a short red vertical rule beside caveat callouts (`\caveatnote`) |
 | Worked example (`example`) | `nmExample` / `956000` | Dark amber heading and "Worked example" label; numbered steps |

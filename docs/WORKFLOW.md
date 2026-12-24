@@ -45,7 +45,7 @@ The lecturer owns the claims, the titles, the storyboard and what the lecture is
 
 ## Rules that save rounds
 
-- One claim per slide, stated in the title; under 30 characters.
+- One claim per slide, stated in `Line:` and in the study text, never in the title. The title names the subject or asks the question, under 30 characters, and gives no answer away (POLICY.md).
 - A visual on every slide, as large as the slide allows; whitespace around a figure is a defect.
 - Bullets are one line each; dense sentences go to the notes or the study PDF.
 - Reveal only where the order is the explanation; the PDF always shows the complete slide.
